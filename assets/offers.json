@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Limited Time Offer 🎉",
+    "content": "<p>Get 50% off on all services today!</p>",
+    "image": "assets/img/image4.jpg"
+
+  },
+  {
+    "title": "Free Audit 🔍",
+    "content": "<p>Book a <b>free website audit</b> now!</p>",
+    "image": "assets/img/image10.jpg"
+
+  },
+  {
+    "title": "Special Deal 💎",
+    "content": "<p>Sign up and receive <b>3 months free hosting</b>.</p>",
+    "image": "assets/img/image4.jpg"
+
+  }
+]
